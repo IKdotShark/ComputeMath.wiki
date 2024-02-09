@@ -1,4 +1,4 @@
-# RUS
+# Ru description
 ## Описание переменных
 * `A` - Матрица коэффициентов СЛАУ
 * `B `- Свободные элементы СЛАУ
@@ -71,7 +71,7 @@ for i in range(len(solution)):
     print(f"X{i+1} = {round(solution[i])}")
 ```
 ---
-# ENG
+# Eng description
 ## Description of variables
 * `A` - SLAE coefficient matrix
 * `B ` - Free elements of SLAE
@@ -143,4 +143,3 @@ print("Solving a system of equations:")
 for i in range(len(solution)):
      print(f"X{i+1} = {round(solution[i])}")
 ```
-...

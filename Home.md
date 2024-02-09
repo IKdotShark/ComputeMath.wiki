@@ -301,3 +301,15 @@ $$
 y + z = 5 \implies y + 3 = 5 \implies y = 2
 $$
 $$
+$$
+z = 3
+$$
+$$
+y + z = 5 \implies y + 3 = 5 \implies y = 2
+$$
+$$
+x + y + z = 6 \implies x + 2 + 3 = 6 \implies x = 1
+$$
+
+### Result
+$$x = 1, y = 2, z =3$$

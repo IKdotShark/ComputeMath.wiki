@@ -27,6 +27,58 @@ $$0 \leq t \leq 2 \pi$$
 Построение графика.
 `graph(x,y)`
 
+### Используемые функции
+1. func(t):
+> Описание: Это основная функция, для которой требуется вычислить производные.
+
+> Вход: t - параметр функции.
+
+> Выход: Значение функции в заданной точке t.
+
+2. Right_derivative(t, h):
+> Описание: Функция для вычисления правой производной.
+
+> Вход: t - точка, в которой требуется вычислить производную, h - шаг для приближенного вычисления производной.
+
+> Выход: Приближенное значение правой производной в точке t.
+
+3. Left_derivative(t, h):
+> Описание: Функция для вычисления левой производной.
+
+> Вход: t - точка, в которой требуется вычислить производную, h - шаг для приближенного вычисления производной.
+
+> Выход: Приближенное значение левой производной в точке t.
+
+4. Total_derivative(t, h):
+> Описание: Функция для вычисления средней (центральной) производной.
+
+> Вход: t - точка, в которой требуется вычислить производную, h - шаг для приближенного вычисления производной.
+
+> Выход: Приближенное значение средней производной в точке t.
+
+5. Sec_Order_derivative(t, h):
+> Описание: Функция для вычисления второй производной (численно).
+
+> Вход: t - точка, в которой требуется вычислить производную, h - шаг для приближенного вычисления производной.
+
+> Выход: Приближенное значение второй производной в точке t.
+
+6. Accurate_Total_derivative(t) и Accurate_Sec_Order_derivative(t):
+> Описание: Функции для вычисления точных значений средней и второй производной соответственно.
+
+> Вход: t - точка, в которой требуется вычислить производную.
+
+> Выход: Точное значение средней или второй производной в точке t.
+
+7. graph(x, y):
+> Описание: Функция для построения графика функции.
+
+> Вход: x - массив значений по оси X, y - массив значений по оси Y.
+
+> Действие: Строит график функции в заданных точках.
+
+> Вывод: Отображает график функции с заданными названием, подписями осей и сеткой.
+
 # Eng description
 ## Libraries used
 * numpy - to create an array of t parameter values using the `np.linspace` function, and to calculate the x and y values for a given t parameter in the `parametric_function` function.
@@ -55,3 +107,55 @@ Assigning parametric values to functions x and y using the previously described 
 `x, y = parametric_function(t)`
 Building a graph.
 `graph(x,y)`
+
+### Using functions
+1.func(t):
+> Description: This is a basic function that requires derivatives to be calculated.
+
+> Input: t - function parameter.
+
+> Output: Value of the function at a given point t.
+
+2. Right_derivative(t, h):
+> Description: Function for calculating the right derivative.
+
+> Input: t - the point at which the derivative needs to be calculated, h - the step for approximate calculation of the derivative.
+
+> Output: Approximate value of the right derivative at point t.
+
+3. Left_derivative(t, h):
+> Description: Function for calculating the left derivative.
+
+> Input: t - the point at which the derivative needs to be calculated, h - the step for approximate calculation of the derivative.
+
+> Output: Approximate value of the left derivative at point t.
+
+4. Total_derivative(t, h):
+> Description: Function for calculating the average (central) derivative.
+
+> Input: t - the point at which the derivative needs to be calculated, h - the step for approximate calculation of the derivative.
+
+> Output: Approximate value of the average derivative at point t.
+
+5. Sec_Order_derivative(t, h):
+> Description: Function for calculating the second derivative (numerically).
+
+> Input: t - the point at which the derivative needs to be calculated, h - the step for approximate calculation of the derivative.
+
+> Output: Approximate value of the second derivative at point t.
+
+6. Accurate_Total_derivative(t) and Accurate_Sec_Order_derivative(t):
+> Description: Functions for calculating the exact values of the average and second derivative, respectively.
+
+> Input: t - the point at which the derivative needs to be calculated.
+
+> Output: The exact value of the average or second derivative at point t.
+
+7. graph(x, y):
+> Description: Function for plotting a function graph.
+
+> Input: x - array of values along the X axis, y - array of values along the Y axis.
+
+> Action: Builds a graph of the function at given points.
+
+> Output: Displays a graph of a function with the specified title, axis labels, and grid.

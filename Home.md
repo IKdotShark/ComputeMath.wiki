@@ -196,6 +196,34 @@ $$f'(x) \approx \frac{f(t+h)-f(t-h)}{2h}$$
 
 $$ f''(x) \approx \frac{f(t+h)-2f(t)+f(t+h)}{h^2} $$
 
+## [Лабораторная работа №4](https://github.com/IKdotShark/ComputeMath/wiki/ComputMath_lab4)
+Численное интегрирование
+Интегралов функции `f(x)=sin(x)` на заданном интервале `[a,b]`:
+## **Метод прямоугольников**:
+* Для вычисления площади под кривой используется прямоугольник, чья высота равна значению функции в левом конце каждого интервала.
+*  Общая площадь вычисляется путем суммирования площадей прямоугольников на всех интервалах.
+**Левые прямоугольники**
+$$I \approx \sum_{i=1}^{n}h\cdot f(x_{i-1})$$
+**Средние прямоугольники**
+ $$I \approx \sum_{i=1}^{n}f(x_{i-0.5})\cdot h$$
+**Правые прямоугольники**
+$$I \approx \sum_{i=1}^{n}h\cdot f(x_{i})$$
+**Длина каждой части**
+$$h = \frac{b-a}{n}$$
+## **Метод трапеций**:
+* Для вычисления площади под кривой используется трапеция, ограниченная функцией и отрезком по оси x.
+* Общая площадь вычисляется путем суммирования площадей трапеций на всех интервалах.
+$$I \approx \sum_{i=1}^{n} \frac{f(x_{i})+f(x_{i-1})}{2} \cdot h  $$
+## **Метод Симпсона**:
+* Для вычисления площади под кривой используется криволинейная трапеция, которая аппроксимирует кривую кусочно-квадратичной функцией.
+* Общая площадь вычисляется путем суммирования площадей криволинейных трапеций на всех интервалах.
+$$I \approx \frac{h}{3}(f(a)-f(b)+4\sum_{i=1}^{n}f(x_{2i-1})+2\sum_{i=1}^{n}f(x_{2i}))$$
+,где $$ h = \frac{b-a}{2n}, x_{0}=a,x=x_{i-1}+h, i=1,2,3,4,5\dots 2n$$
+
+Затем программа находит значения площадей, вычисленных каждым из методов, и сравнивает их с аналитическим решением для данной функции `f(x)=sin(x)`. Разница между численными значениями и аналитическим решением отображается на графике.
+
+На выходе программа демонстрирует, насколько каждый из численных методов приближается к аналитическому решению интеграла функции `f(x)` на заданном интервале.
+
 ---
 
 # Eng description
@@ -358,6 +386,29 @@ $$
 ### Result
 $$x = 1, y = 2, z =3$$
 
+## [Lab #2](https://github.com/IKdotShark/ComputeMath/wiki/ComputMath_lab2)
+
+### **Dichotomy method** (bisection):
+- This is a root search method based on the principle of dividing a segment in half.
+- The initial segment must be chosen so that the function f(x) has values with different signs at its ends.
+- Then the segment is divided in half, and half is selected by changing the boundaries depending on the signs of the function.
+- The process continues until the difference between the boundaries of the segment becomes sufficiently small or the function reaches zero.
+
+### **Simple iteration method**:
+
+- This method is based on finding a fixed point of the function g(x), derived from the original equation f(x)=0.
+- The initial approximation x0​ is selected, and then the sequence $$x_{n+1}=g(x_{n}) $$ is constructed
+- The process is repeated until the difference between successive approximations becomes sufficiently small.
+
+### **Newton's method**:
+
+- This method uses a local approximation of the function to the tangent at a point close to the root.
+- The initial approximation x0​ is chosen arbitrarily.
+- At each iteration, a new approximation is calculated using the formula $$x_{n+1}=x_{n}-\frac{f(x_{n})}{f'(x_{n})}$$
+- The process is repeated until the difference between successive approximations becomes sufficiently small.
+
+The program provides examples of using each method to find the root of the function $$f(x) = x^2-2$$ specified in the function `func(x)`. Each method is applied to a given function with an initial guess of 1.
+
 ## [Lab 3](https://github.com/IKdotShark/ComputeMath/wiki/ComputMath_lab3)
 Numerical differentiation
 The concepts of right and left difference derivatives, central difference derivative and second difference derivative are used.
@@ -377,3 +428,31 @@ $$f'(x) \approx \frac{f(t+h)-f(t-h)}{2h}$$
 > **Second Difference Derivative**: An approximation of the second derivative of a function at a point, based on the difference in function values between adjacent points divided by the square of the step.
 
 $$ f''(x) \approx \frac{f(t+h)-2f(t)+f(t+h)}{h^2} $$
+
+## [Lab #4](https://github.com/IKdotShark/ComputeMath/wiki/ComputMath_lab4)
+Numerical integration
+Integrals of the function `f(x)=sin(x)` on a given interval `[a,b]`:
+## **Rectangle method**:
+* To calculate the area under a curve, use a rectangle whose height is equal to the value of the function at the left end of each interval.
+* The total area is calculated by summing the areas of the rectangles at all intervals.
+**Left rectangles**
+$$I \approx \sum_{i=1}^{n}h\cdot f(x_{i-1})$$
+**Medium rectangles**
+  $$I \approx \sum_{i=1}^{n}f(x_{i-0.5})\cdot h$$
+**Right rectangles**
+$$I \approx \sum_{i=1}^{n}h\cdot f(x_{i})$$
+**Length of each part**
+$$h = \frac{b-a}{n}$$
+## **Trapezoid method**:
+* To calculate the area under a curve, a trapezoid bounded by a function and a segment along the x-axis is used.
+* The total area is calculated by summing the areas of the trapezoids at all intervals.
+$$I \approx \sum_{i=1}^{n} \frac{f(x_{i})+f(x_{i-1})}{2} \cdot h $$
+## **Simpson method**:
+* To calculate the area under a curve, a curved trapezoid is used, which approximates the curve with a piecewise quadratic function.
+* The total area is calculated by summing the areas of curved trapezoids at all intervals.
+$$I \approx \frac{h}{3}(f(a)-f(b)+4\sum_{i=1}^{n}f(x_{2i-1})+2\sum_{ i=1}^{n}f(x_{2i}))$$
+,where $$ h = \frac{b-a}{2n}, x_{0}=a,x=x_{i-1}+h, i=1,2,3,4,5\dots 2n$$
+
+The program then finds the area values calculated by each method and compares them with the analytical solution for the given function `f(x)=sin(x)`. The difference between the numerical values and the analytical solution is displayed on the graph.
+
+At the output, the program demonstrates how each of the numerical methods approaches the analytical solution of the integral of the function `f(x)` on a given interval.

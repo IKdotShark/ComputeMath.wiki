@@ -218,7 +218,8 @@ $$I \approx \sum_{i=1}^{n} \frac{f(x_{i})+f(x_{i-1})}{2} \cdot h  $$
 * Для вычисления площади под кривой используется криволинейная трапеция, которая аппроксимирует кривую кусочно-квадратичной функцией.
 * Общая площадь вычисляется путем суммирования площадей криволинейных трапеций на всех интервалах.
 $$I \approx \frac{h}{3}(f(a)-f(b)+4\sum_{i=1}^{n}f(x_{2i-1})+2\sum_{i=1}^{n}f(x_{2i}))$$
-,где $$ h = \frac{b-a}{2n}, x_{0}=a,x=x_{i-1}+h, i=1,2,3,4,5\dots 2n$$
+,где
+$$h = \frac{b-a}{2n}, x_{0}=a,x=x_{i-1}+h, i=1,2,3,4,5\dots 2n $$
 
 Затем программа находит значения площадей, вычисленных каждым из методов, и сравнивает их с аналитическим решением для данной функции `f(x)=sin(x)`. Разница между численными значениями и аналитическим решением отображается на графике.
 
@@ -451,7 +452,8 @@ $$I \approx \sum_{i=1}^{n} \frac{f(x_{i})+f(x_{i-1})}{2} \cdot h $$
 * To calculate the area under a curve, a curved trapezoid is used, which approximates the curve with a piecewise quadratic function.
 * The total area is calculated by summing the areas of curved trapezoids at all intervals.
 $$I \approx \frac{h}{3}(f(a)-f(b)+4\sum_{i=1}^{n}f(x_{2i-1})+2\sum_{ i=1}^{n}f(x_{2i}))$$
-,where $$ h = \frac{b-a}{2n}, x_{0}=a,x=x_{i-1}+h, i=1,2,3,4,5\dots 2n$$
+,where 
+$$h = \frac{b-a}{2n}, x_{0}=a,x=x_{i-1}+h, i=1,2,3,4,5\dots 2n$$
 
 The program then finds the area values calculated by each method and compares them with the analytical solution for the given function `f(x)=sin(x)`. The difference between the numerical values and the analytical solution is displayed on the graph.
 

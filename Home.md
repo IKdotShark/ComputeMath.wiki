@@ -152,6 +152,26 @@ $$
 ### Итог
 $$x = 1, y = 2, z =3$$
 
+## [Лабораторная работа №3](https://github.com/IKdotShark/ComputeMath/wiki/ComputMath_lab3)
+Численное дифференцирование
+Используются понятия правая и левая разностные производные, центральная разностная производная и вторая разностная производная.
+
+>  **Правая разностная производная**: Приближенное значение производной функции в точке, основанное на разнице значений функции между этой точкой и соседней справа, деленной на шаг. 
+
+$$ f'(x) \approx \frac{f(t+h)-f(t)}{h} $$
+
+> **Левая разностная производная**: Приближенное значение производной функции в точке, основанное на разнице значений функции между этой точкой и соседней слева, деленной на шаг. 
+
+$$f'(x) \approx \frac{f(t)-f(t-h)}{h}$$
+
+> **Центральная разностная производная**: Приближенное значение производной функции в точке, основанное на разнице значений функции между соседними точками справа и слева от данной, деленной на двойной шаг.  
+
+$$f'(x) \approx \frac{f(t+h)-f(t-h)}{2h}$$
+
+> **Вторая разностная производная**: Приближенное значение второй производной функции в точке, основанное на разнице значений функции между соседними точками, деленной на квадрат шага.
+
+$$ f''(x) \approx \frac{f(t+h)-2f(t)+f(t+h)}{h^2} $$
+
 ---
 
 # Eng description
@@ -313,3 +333,23 @@ $$
 
 ### Result
 $$x = 1, y = 2, z =3$$
+
+## [Lab 3](https://github.com/IKdotShark/ComputeMath/wiki/ComputMath_lab3)
+Numerical differentiation
+The concepts of right and left difference derivatives, central difference derivative and second difference derivative are used.
+
+> **Right Difference Derivative**: An approximation of the derivative of a function at a point, based on the difference in the value of the function between that point and the one to the right, divided by the step.
+
+$$ f'(x) \approx \frac{f(t+h)-f(t)}{h} $$
+
+> **Left Difference Derivative**: An approximation of the derivative of a function at a point, based on the difference in the function values between that point and its left neighbor, divided by the step.
+
+$$f'(x) \approx \frac{f(t)-f(t-h)}{h}$$
+
+> **Central Difference Derivative**: An approximation of the derivative of a function at a point, based on the difference in function values between adjacent points to the right and left of the given point, divided by double the step.
+
+$$f'(x) \approx \frac{f(t+h)-f(t-h)}{2h}$$
+
+> **Second Difference Derivative**: An approximation of the second derivative of a function at a point, based on the difference in function values between adjacent points divided by the square of the step.
+
+$$ f''(x) \approx \frac{f(t+h)-2f(t)+f(t+h)}{h^2} $$
